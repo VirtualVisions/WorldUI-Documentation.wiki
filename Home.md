@@ -50,18 +50,6 @@ All others can be easily used by world creators.
 | Slider Volume          | Control the volume of a list of AudioSources.                                                 |
 | Toggle Objects         | Toggle On and Off a list of GameObjects.                                                      |
 
-## Modules
-
-WorldUI comes with a system for implementing "Modules".
-You can implement your own by inheriting from "WuiModuleBase" from the "Vowgan.WorldUI.Modules" namespace.
-
-Two modules are provided by this system:
-
-| Module              | Description                                                                    |
-| ------------------- | ------------------------------------------------------------------------------ |
-| Wui Quality Module  | Control different quality features of the world between High, Medium, and Low. |
-| Wui Teleport Module | Fully-featured teleport system with transition effects.                        |
-
 ## Attributes
 
 There's some custom attributes implemented into this project you can make use of.
