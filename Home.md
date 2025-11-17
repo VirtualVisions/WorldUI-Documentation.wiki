@@ -49,17 +49,3 @@ All others can be easily used by world creators.
 | Slider Post Processing | Control the intensity of a list of PostProcessing Volumes.                                    |
 | Slider Volume          | Control the volume of a list of AudioSources.                                                 |
 | Toggle Objects         | Toggle On and Off a list of GameObjects.                                                      |
-
-## Attributes
-
-There's some custom attributes implemented into this project you can make use of.
-
-| Attributes       | Description                                                                                                                                     |
-| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| FindObject       | Runs "FindObjectOfType" during PostProcessScene. Field must be Serialized.                                                                      |
-| FindParent       | Runs "GetComponent" on the instance's Parent transform during PostProcessScene. Field must be Serialized.                                       |
-| FindObjectArray  | Runs "FindObjectsOfType" during PostProcessScene. Field must be an array and Serialized.                                                        |
-| FindSiblings     | Runs "GetComponentsInChildren" on the instance's Parent transform during PostProcessScene. Field must be an array and Serialized.               |
-| FindChildren     | Runs "GetComponentsInChildren" during PostProcessScene. Field must be an array and Serialized.                                                  |
-| SubclassDropdown | Display a dropdown of all non-abstract subclasses of the given field. This must be used in conjunction with the 'SerializeReference' attribute. |
-| Vector2Label     | Enforce custom labels for the X and Y values on a Vector2 field.                                                                                |
