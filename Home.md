@@ -1,5 +1,8 @@
 # WorldUI Documentation
 
+Our documentation is always improving! If you have suggestions or corrections, feel free to reach out on our Discord server.
+https://discord.gg/nS3x5Pr
+
 ## Description
 
 WorldUI (WUI) is a tool to create your own styled UI menu for your VRChat world.
