@@ -1,5 +1,11 @@
 # WorldUI Documentation
 
+Get WorldUI Here!
+- Patreon: https://patreon.com/posts/143818103
+- Jinxxy: https://jinxxy.com/Vowgan/WorldUI
+- Gumroad: https://vowgan.gumroad.com/l/WorldUI
+- Booth: https://vowgan.booth.pm/items/7652053
+
 Our documentation is always improving! If you have suggestions or corrections, feel free to reach out on our Discord server.
 https://discord.gg/nS3x5Pr
 
